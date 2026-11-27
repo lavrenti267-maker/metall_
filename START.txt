@@ -1,0 +1,17 @@
+﻿Калькулятор металлурга L
+Версия оформления L. Расчёт основных параметров кислородного конвертера, вариант 2.
+
+Windows 10/11 x64
+1. Распакуйте архив целиком.
+2. Запустите MetalCalc-L.exe. Java 21 включена в комплект.
+3. Создать личный аккаунт.
+
+Локальная база Windows: %LOCALAPPDATA%\MetalCalc-L\metalcalc.sqlite
+В Linux и macOS с графической Java 19 или новее: java -jar metalcalc.jar
+
+Исходники и автоматические тесты: папка source.
+Сборка из исходников с JDK 19+ и Maven: mvn clean package
+История проекта: git clone metalcalc-history.bundle
+
+Сборка Windows-лаунчера из папки source с Zig 0.15.2:
+zig cc -target x86_64-windows-gnu -O2 -s -Wl,--subsystem,windows -municode distribution/launcher.c -o MetalCalc-L.exe
